@@ -131,13 +131,10 @@
 										</p>
 									{/if}
 									<a
-										href="https://chat.whatsapp.com/2naM3nPDYs08qymMxBIE8v?mode=gi_t"
-										target="_blank"
-										rel="noopener noreferrer"
+										href={resolve('anmeldung/')}
 										class="mt-3 inline-flex items-center gap-1.5 text-sm font-bold underline decoration-current/40 hover:decoration-current rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-error focus-visible:outline-offset-2"
 									>
-										Fragen? Schreib uns auf WhatsApp
-										<Icon name="open_in_new" class="text-sm leading-none opacity-70" />
+										Fragen? Zum Kontaktformular
 									</a>
 								</div>
 							</div>
@@ -178,8 +175,10 @@
 													requestMapConsent(
 														locationOrUndefined(nextEvent.location)!,
 														event.currentTarget
-													)}>{locationOrUndefined(nextEvent.location)}</button
+													)}
 											>
+												{locationOrUndefined(nextEvent.location)}
+											</button>
 										{:else}
 											<span class="font-bold text-on-surface">{displayEventTitle(nextEvent)}</span>
 										{/if}
@@ -200,7 +199,7 @@
 									<a
 										href={rundenZettelUrl(nextEvent.start)}
 										target="_blank"
-										rel="noopener noreferrer"
+										rel="external noopener noreferrer"
 										aria-label="Runden-Zettel: Wer bringt welches Spiel mit? (öffnet extern)"
 										class="ui-button mb-2 inline-flex items-center gap-2 rounded-xl border border-primary/30 bg-primary/8 px-5 py-2.5 text-sm font-bold text-primary transition-colors hover:bg-primary/12 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary focus-visible:outline-offset-2"
 									>
@@ -232,8 +231,7 @@
 						Spieleabend im Tecklenburger Land
 					</h2>
 					<p class="text-xl text-on-surface-variant max-w-xl mb-8 leading-relaxed">
-						Termine erscheinen hier, sobald sie im Kalender stehen. Schau auch in der
-						WhatsApp-Gruppe vorbei.
+						Termine erscheinen hier, sobald sie im Kalender stehen.
 					</p>
 				{/if}
 			</div>
@@ -327,20 +325,24 @@
 					<div class="pt-4 flex flex-wrap gap-3">
 						<span
 							class="bg-tertiary-container text-on-tertiary-container px-3 py-1 rounded-sm text-sm font-bold"
-							>Strategiespiele</span
 						>
+							Strategiespiele
+						</span>
 						<span
 							class="bg-tertiary-container text-on-tertiary-container px-3 py-1 rounded-sm text-sm font-bold"
-							>Eurogames</span
 						>
+							Eurogames
+						</span>
 						<span
 							class="bg-tertiary-container text-on-tertiary-container px-3 py-1 rounded-sm text-sm font-bold"
-							>Partyspiele</span
 						>
+							Partyspiele
+						</span>
 						<span
 							class="bg-tertiary-container text-on-tertiary-container px-3 py-1 rounded-sm text-sm font-bold"
-							>Für alle</span
 						>
+							Für alle
+						</span>
 					</div>
 				</div>
 			</div>
@@ -356,8 +358,9 @@
 					<span
 						aria-hidden="true"
 						class="shrink-0 w-9 h-9 rounded-full bg-primary text-on-primary font-extrabold font-headline flex items-center justify-center text-base select-none"
-						>1</span
 					>
+						1
+					</span>
 					<div>
 						<p class="font-bold font-headline text-on-surface text-lg leading-snug">
 							Termin aussuchen
@@ -378,8 +381,9 @@
 					<span
 						aria-hidden="true"
 						class="shrink-0 w-9 h-9 rounded-full bg-primary text-on-primary font-extrabold font-headline flex items-center justify-center text-base select-none"
-						>2</span
 					>
+						2
+					</span>
 					<div>
 						<p class="font-bold font-headline text-on-surface text-lg leading-snug">
 							Einfach vorbeikommen
@@ -404,32 +408,33 @@
 					<span
 						aria-hidden="true"
 						class="shrink-0 w-9 h-9 rounded-full bg-primary text-on-primary font-extrabold font-headline flex items-center justify-center text-base select-none"
-						>3</span
 					>
+						3
+					</span>
 					<div>
 						<p class="font-bold font-headline text-on-surface text-lg leading-snug">
 							Im Kontakt bleiben
 						</p>
 						<p class="text-on-surface-variant mt-1.5 leading-relaxed">
-							Wer möchte, tritt unserer <a
-								href="https://chat.whatsapp.com/2naM3nPDYs08qymMxBIE8v?mode=gi_t"
-								target="_blank"
-								rel="noopener noreferrer"
-								aria-label="WhatsApp-Gruppe beitreten (öffnet extern)"
+							Wenn du Fragen hast, schreib uns über das
+							<a
+								href={resolve('anmeldung/')}
 								class="font-bold text-primary underline decoration-primary/40 hover:decoration-primary rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary focus-visible:outline-offset-1"
-								>WhatsApp-Gruppe</a
-							> bei und verpasst keine Termine oder spontanen Runden mehr.
+							>
+								Kontaktformular
+							</a>.
 						</p>
 						<p class="text-on-surface-variant mt-2 leading-relaxed">
-							Oder folge uns auf
+							Unter den Mitspielenden gibt es eine WhatsApp-Gruppe. Du findest uns auch auf
 							<a
 								href="https://www.facebook.com/p/Spieletreff-Tecklenburger-Land-100064257206980/"
 								target="_blank"
 								rel="noopener noreferrer"
 								aria-label="Spieletreff Tecklenburger Land auf Facebook (öffnet extern)"
 								class="font-bold text-primary underline decoration-primary/40 hover:decoration-primary rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary focus-visible:outline-offset-1"
-								>Facebook</a
 							>
+								Facebook
+							</a>
 							und
 							<a
 								href="https://www.instagram.com/spielteckland?igsh=dTZvbGVnbjJ6MTZ0"
@@ -437,8 +442,9 @@
 								rel="noopener noreferrer"
 								aria-label="Spieletreff Tecklenburger Land auf Instagram (öffnet extern)"
 								class="font-bold text-primary underline decoration-primary/40 hover:decoration-primary rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary focus-visible:outline-offset-1"
-								>Instagram</a
-							>.
+							>
+								Instagram
+							</a>.
 						</p>
 					</div>
 				</li>
@@ -470,8 +476,9 @@
 							href={resolve('kalender/#bevorstehende-termine')}
 							aria-label="{displayEventTitle(event)}, im Kalender ansehen"
 							class="absolute inset-0 z-0 rounded-xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary focus-visible:outline-offset-[-2px]"
-							><span class="sr-only">Im Kalender ansehen</span></a
 						>
+							<span class="sr-only">Im Kalender ansehen</span>
+						</a>
 						<div class={`flex flex-col h-full ${i === 0 ? 'p-10' : 'p-8'}`}>
 							<div
 								class={`font-bold text-sm tracking-widest uppercase mb-4 ${i === 0 ? 'text-on-primary-container/70' : 'text-on-surface-variant'}`}
@@ -524,18 +531,13 @@
 			>
 				<Icon name="event_busy" class="text-7xl mb-4 block opacity-30" />
 				<p class="text-2xl font-bold font-headline">Keine bevorstehenden Termine</p>
-				<p class="mt-2 text-lg">
-					Kein Treffen in Sicht? Tritt der WhatsApp-Gruppe bei und verpasse keine spontanen Runden.
-				</p>
+				<p class="mt-2 text-lg">Fragen zu den nächsten Treffen? Schreib uns gerne.</p>
 				<a
-					href="https://chat.whatsapp.com/2naM3nPDYs08qymMxBIE8v?mode=gi_t"
-					target="_blank"
-					rel="noopener noreferrer"
-					aria-label="WhatsApp-Gruppe beitreten (öffnet extern)"
+					href={resolve('anmeldung/')}
 					class="mt-6 inline-flex items-center gap-2 bg-primary text-on-primary px-5 py-2.5 rounded-xl font-bold text-sm hover:bg-primary/90 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary focus-visible:outline-offset-2"
 				>
 					<Icon name="forum" class="text-base leading-none" />
-					WhatsApp-Gruppe beitreten
+					Zum Kontaktformular
 				</a>
 			</div>
 		{:else}
@@ -587,36 +589,6 @@
 				</a>
 			</div>
 			<InstagramPost shortcode="DUI0b9ZDASy" profileUrl="https://www.instagram.com/spielteckland" />
-		</div>
-	</section>
-
-	<!-- CTA -->
-	<section class="py-24 px-8 max-w-5xl mx-auto text-center">
-		<div class="bg-primary p-12 md:p-20 rounded-3xl shadow-2xl relative overflow-hidden">
-			<div class="absolute top-0 right-0 p-8 opacity-10">
-				<Icon name="casino" fill class="text-9xl" />
-			</div>
-			<h2
-				class="text-3xl md:text-5xl font-extrabold font-headline text-on-primary mb-6 relative z-10"
-			>
-				Immer dabei sein?
-			</h2>
-			<p class="text-on-primary/90 text-lg mb-10 max-w-2xl mx-auto relative z-10 leading-relaxed">
-				Tritt unserer WhatsApp-Gruppe bei und verpasse keine Treffen oder spontanen Spielrunden
-				mehr.
-			</p>
-			<div class="flex justify-center relative z-10">
-				<a
-					href="https://chat.whatsapp.com/2naM3nPDYs08qymMxBIE8v?mode=gi_t"
-					target="_blank"
-					rel="noopener noreferrer"
-					aria-label="WhatsApp-Community beitreten (öffnet WhatsApp)"
-					class="ui-button bg-surface-container-lowest text-primary px-10 py-4 rounded-xl font-bold text-lg inline-flex items-center gap-2"
-				>
-					WhatsApp-Community beitreten
-					<Icon name="open_in_new" class="text-base leading-none opacity-70" />
-				</a>
-			</div>
 		</div>
 	</section>
 </main>

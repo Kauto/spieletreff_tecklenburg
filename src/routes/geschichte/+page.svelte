@@ -83,8 +83,7 @@
 
 			<p>
 				Und so wurde der Spieletreff Tecklenburger Land geboren. Über die Zeit fanden viele weitere
-				Spieler den Weg zum Treffen – durch Mundpropaganda, die Facebook-Gruppe und heute vor allem
-				über WhatsApp.
+				Spieler den Weg zum Treffen – durch Mundpropaganda und die Facebook-Gruppe.
 			</p>
 
 			<p>
@@ -103,11 +102,10 @@
 			</p>
 
 			<p>
-				Daher verzichtet die Gruppe auf unnötige Formalien. Wer mag, gibt kurz in der
-				WhatsApp-Gruppe Bescheid, dass er kommt – so kann auf Nachzügler gewartet werden. Denn
-				sobald die Spielerunden aufgeteilt sind und die Spiele begonnen haben, lässt sich ein
-				laufendes Spiel kaum noch um weitere Teilnehmer erweitern. Eine Pflicht ist das jedoch
-				nicht.
+				Daher verzichtet die Gruppe auf unnötige Formalien. Wer mag, meldet sich vorab an – so kann
+				auf Nachzügler gewartet werden. Denn sobald die Spielerunden aufgeteilt sind und die Spiele
+				begonnen haben, lässt sich ein laufendes Spiel kaum noch um weitere Teilnehmer erweitern.
+				Eine Pflicht ist das jedoch nicht.
 			</p>
 
 			<p>
@@ -173,15 +171,11 @@
 					Nächsten Termin ansehen
 				</a>
 				<a
-					href="https://chat.whatsapp.com/2naM3nPDYs08qymMxBIE8v?mode=gi_t"
-					target="_blank"
-					rel="noopener noreferrer"
-					aria-label="WhatsApp-Gruppe beitreten (öffnet extern)"
+					href={resolve('anmeldung/')}
 					class="ui-button inline-flex items-center gap-2 bg-surface-container text-on-surface px-6 py-3 rounded-lg font-bold text-base"
 				>
 					<Icon name="forum" class="text-xl leading-none" />
-					WhatsApp-Gruppe
-					<Icon name="open_in_new" class="text-sm leading-none" />
+					Zum Kontaktformular
 				</a>
 				<a
 					href="https://www.facebook.com/p/Spieletreff-Tecklenburger-Land-100064257206980/"

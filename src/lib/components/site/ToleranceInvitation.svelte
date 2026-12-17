@@ -22,7 +22,7 @@
 
 	function onTabKeydown(event: KeyboardEvent, index: number): void {
 		const last = invitationLanguages.length - 1;
-		let next = index;
+		let next: number;
 
 		if (event.key === 'ArrowRight') next = index === last ? 0 : index + 1;
 		else if (event.key === 'ArrowLeft') next = index === 0 ? last : index - 1;

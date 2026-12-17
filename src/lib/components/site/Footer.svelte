@@ -24,32 +24,42 @@
 				<li>
 					<a
 						class="footer-link focus-ring min-h-11 inline-flex rounded-xl px-2 py-1 text-on-surface-variant transition-colors duration-200 hover:bg-surface-container hover:text-primary"
-						href={resolve('/')}>Home</a
+						href={resolve('/')}
 					>
+						Home
+					</a>
 				</li>
 				<li>
 					<a
 						class="footer-link focus-ring min-h-11 inline-flex rounded-xl px-2 py-1 text-on-surface-variant transition-colors duration-200 hover:bg-surface-container hover:text-primary"
-						href={resolve('kalender/')}>Kalender</a
+						href={resolve('kalender/')}
 					>
+						Kalender
+					</a>
 				</li>
 				<li>
 					<a
 						class="footer-link focus-ring min-h-11 inline-flex rounded-xl px-2 py-1 text-on-surface-variant transition-colors duration-200 hover:bg-surface-container hover:text-primary"
-						href={resolve('geschichte/')}>Geschichte</a
+						href={resolve('geschichte/')}
 					>
+						Geschichte
+					</a>
 				</li>
 				<li>
 					<a
 						class="footer-link focus-ring min-h-11 inline-flex rounded-xl px-2 py-1 text-on-surface-variant/60 text-sm transition-colors duration-200 hover:bg-surface-container hover:text-primary"
-						href={resolve('datenschutz/')}>Datenschutz</a
+						href={resolve('datenschutz/')}
 					>
+						Datenschutz
+					</a>
 				</li>
 				<li>
 					<a
 						class="footer-link focus-ring min-h-11 inline-flex rounded-xl px-2 py-1 text-on-surface-variant/60 text-sm transition-colors duration-200 hover:bg-surface-container hover:text-primary"
-						href={resolve('impressum/')}>Impressum</a
+						href={resolve('impressum/')}
 					>
+						Impressum
+					</a>
 				</li>
 			</ul>
 		</div>
@@ -59,27 +69,15 @@
 			</h4>
 			<p class="text-base text-on-surface-variant">Mario Lampe</p>
 			<a
-				class="footer-link focus-ring min-h-11 inline-flex rounded-xl px-2 py-1 font-bold text-primary transition-colors duration-200 hover:bg-surface-container hover:text-primary/90 break-all"
-				href="mailto:spielen@spieletreff-tecklenburgerland.de"
+				class="footer-link focus-ring min-h-11 inline-flex rounded-xl px-2 py-1 font-bold text-primary transition-colors duration-200 hover:bg-surface-container hover:text-primary/90"
+				href={resolve('anmeldung/')}
 			>
-				spielen@spieletreff-tecklenburgerland.de
+				Zum Kontaktformular
 			</a>
 			<h4 class="font-headline text-xs font-bold uppercase tracking-widest text-primary mt-2">
 				Community
 			</h4>
 			<ul class="space-y-2">
-				<li>
-					<a
-						href="https://chat.whatsapp.com/2naM3nPDYs08qymMxBIE8v?mode=gi_t"
-						target="_blank"
-						rel="noopener noreferrer"
-						aria-label="WhatsApp-Gruppe beitreten (öffnet extern)"
-						class="footer-link focus-ring min-h-11 inline-flex rounded-xl px-2 py-1 text-on-surface-variant transition-colors duration-200 hover:bg-surface-container hover:text-primary"
-					>
-						WhatsApp
-						<Icon name="arrow_outward" class="link-icon text-base" />
-					</a>
-				</li>
 				<li>
 					<a
 						href="https://www.facebook.com/p/Spieletreff-Tecklenburger-Land-100064257206980/"

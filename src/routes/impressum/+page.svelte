@@ -32,9 +32,9 @@
 				<section class="space-y-2">
 					<h2 class="text-xl font-bold font-headline text-on-surface">Kontaktmöglichkeiten</h2>
 					<p>
-						Telefon: <a class="text-primary font-bold hover:underline" href="tel:+495452919568"
-							>05452 919568</a
-						>
+						Telefon: <a class="text-primary font-bold hover:underline" href="tel:+495452919568">
+							05452 919568
+						</a>
 					</p>
 					<p>
 						E-Mail:

@@ -14,7 +14,7 @@
 		{ href: () => resolve('/'), label: 'Start' },
 		{ href: () => resolve('kalender/'), label: 'Kalender' },
 		{ href: () => resolve('geschichte/'), label: 'Geschichte' },
-		{ href: () => resolve('anmeldung/'), label: 'Anmeldung' }
+		{ href: () => resolve('anmeldung/'), label: 'Anmeldung & Kontakt' }
 	];
 
 	function isActive(href: string): boolean {

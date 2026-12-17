@@ -105,8 +105,9 @@
 					<a
 						href={resolve('datenschutz/')}
 						class="underline hover:text-on-surface-variant rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary focus-visible:outline-offset-1"
-						>Datenschutzerklärung</a
-					>.
+					>
+						Datenschutzerklärung
+					</a>.
 				</p>
 			</div>
 

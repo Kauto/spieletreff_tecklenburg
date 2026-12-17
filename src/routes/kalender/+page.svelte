@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { resolve } from '$app/paths';
 	import MapConsentDialog from '#lib/components/site/MapConsentDialog.svelte';
 	import { calendarStore, displayEventTitle, isCancelledEvent } from '#lib/events.svelte.js';
 	import { locationOrUndefined } from '#lib/location.js';
@@ -126,7 +127,11 @@
 				...(location
 					? { location: { '@type': 'Place', name: placeName.trim(), address: location } }
 					: {}),
-				organizer: { '@type': 'Organization', name: 'Spieletreff Tecklenburger Land', url: SITE_URL }
+				organizer: {
+					'@type': 'Organization',
+					name: 'Spieletreff Tecklenburger Land',
+					url: SITE_URL
+				}
 			};
 		});
 		if (events.length === 0) return '';
@@ -211,7 +216,7 @@
 				<a
 					href={CALENDAR_GOOGLE_SUBSCRIBE_URL}
 					target="_blank"
-					rel="noopener noreferrer"
+					rel="external noopener noreferrer"
 					aria-label="Termine im Google Kalender abonnieren (öffnet extern)"
 					class="inline-flex min-h-11 items-center gap-2 bg-primary text-on-primary px-5 py-2.5 rounded-xl font-bold text-sm hover:bg-primary/90 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary focus-visible:outline-offset-2"
 				>
@@ -220,6 +225,7 @@
 				</a>
 				<a
 					href={CALENDAR_WEBCAL_URL}
+					rel="external"
 					aria-label="Termine als Kalender-Abo für iPhone, Mac und Outlook"
 					class="inline-flex min-h-11 items-center gap-2 bg-surface-container text-on-surface px-5 py-2.5 rounded-xl font-bold text-sm hover:bg-surface-container-high transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary focus-visible:outline-offset-2"
 				>
@@ -258,13 +264,10 @@
 									</p>
 								{/if}
 								<a
-									href="https://chat.whatsapp.com/2naM3nPDYs08qymMxBIE8v?mode=gi_t"
-									target="_blank"
-									rel="noopener noreferrer"
+									href={resolve('anmeldung/')}
 									class="mt-3 inline-flex items-center gap-1.5 text-sm font-bold underline decoration-current/40 hover:decoration-current rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-error focus-visible:outline-offset-2"
 								>
-									Fragen? Schreib uns auf WhatsApp
-									<Icon name="open_in_new" class="text-sm leading-none opacity-70" />
+									Fragen? Zum Kontaktformular
 								</a>
 							</div>
 						</div>
@@ -295,19 +298,13 @@
 				<div class="text-center py-20 text-on-surface-variant">
 					<Icon name="event_busy" class="text-7xl mb-4 block opacity-30" />
 					<p class="text-2xl font-bold font-headline">Keine bevorstehenden Termine</p>
-					<p class="mt-2 text-lg">
-						Kein Treffen in Sicht? Tritt der WhatsApp-Gruppe bei und verpasse keine spontanen
-						Runden.
-					</p>
+					<p class="mt-2 text-lg">Fragen zu den nächsten Treffen? Schreib uns gerne.</p>
 					<a
-						href="https://chat.whatsapp.com/2naM3nPDYs08qymMxBIE8v?mode=gi_t"
-						target="_blank"
-						rel="noopener noreferrer"
-						aria-label="WhatsApp-Gruppe beitreten (öffnet extern)"
+						href={resolve('anmeldung/')}
 						class="mt-6 inline-flex items-center gap-2 bg-primary text-on-primary px-5 py-2.5 rounded-xl font-bold text-sm hover:bg-primary/90 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary focus-visible:outline-offset-2"
 					>
 						<Icon name="forum" class="text-base leading-none" />
-						WhatsApp-Gruppe beitreten
+						Zum Kontaktformular
 					</a>
 				</div>
 			{:else if upcomingGroups.length === 0}
@@ -454,22 +451,18 @@
 	<section class="py-12 px-8 bg-surface">
 		<div class="max-w-7xl mx-auto flex flex-col sm:flex-row sm:items-center justify-between gap-6">
 			<div>
-				<p class="font-bold font-headline text-on-surface text-xl">Keinen Termin verpassen?</p>
+				<p class="font-bold font-headline text-on-surface text-xl">Fragen zu den Treffen?</p>
 				<p class="text-on-surface-variant mt-1 leading-relaxed">
-					Alle Infos und spontane Treffen direkt via WhatsApp, Facebook und Instagram.
+					Schreib uns über das Kontaktformular. Aktuelles findest du auch auf unseren Profilen.
 				</p>
 			</div>
 			<div class="flex flex-wrap items-center gap-3 shrink-0">
 				<a
-					href="https://chat.whatsapp.com/2naM3nPDYs08qymMxBIE8v?mode=gi_t"
-					target="_blank"
-					rel="noopener noreferrer"
-					aria-label="WhatsApp-Community beitreten (öffnet WhatsApp)"
+					href={resolve('anmeldung/')}
 					class="ui-button inline-flex items-center gap-2 bg-primary text-on-primary px-6 py-3 rounded-xl font-bold"
 				>
 					<Icon name="forum" class="text-xl leading-none" />
-					WhatsApp beitreten
-					<Icon name="open_in_new" class="text-sm leading-none opacity-70" />
+					Zum Kontaktformular
 				</a>
 				<a
 					href="https://www.facebook.com/p/Spieletreff-Tecklenburger-Land-100064257206980/"

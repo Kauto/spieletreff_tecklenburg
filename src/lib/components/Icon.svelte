@@ -60,9 +60,9 @@
 </script>
 
 {#if src}
-	<span class={['icon inline-block align-middle shrink-0', className]} aria-hidden="true"
-		>{@html src}</span
-	>
+	<span class={['icon inline-block align-middle shrink-0', className]} aria-hidden="true">
+		{@html src}
+	</span>
 {/if}
 
 <style>

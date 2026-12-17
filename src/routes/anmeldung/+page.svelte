@@ -49,7 +49,7 @@
 
 			const data = await response.json().catch(() => ({}));
 
-			if (!response.ok || data.success === false) {
+			if (!response.ok || data.success !== true) {
 				throw new Error(
 					data.message ?? 'Ein Fehler ist aufgetreten. Bitte versuche es später erneut.'
 				);
@@ -67,15 +67,15 @@
 </script>
 
 <svelte:head>
-	<title>Anmeldung – Spieletreff Tecklenburger Land</title>
+	<title>Anmeldung und Kontakt – Spieletreff Tecklenburger Land</title>
 	<meta
 		name="description"
-		content="Melde dich hier für den Spieletreff Tecklenburger Land an. Wir freuen uns, dich bei unserem nächsten Spieleabend begrüßen zu dürfen."
+		content="Schreib dem Spieletreff Tecklenburger Land oder melde dich vorab für den nächsten Spieleabend an."
 	/>
-	<meta property="og:title" content="Anmeldung – Spieletreff Tecklenburger Land" />
+	<meta property="og:title" content="Anmeldung und Kontakt – Spieletreff Tecklenburger Land" />
 	<meta
 		property="og:description"
-		content="Melde dich hier für den Spieletreff Tecklenburger Land an und freue dich auf einen unvergesslichen Spieleabend."
+		content="Schreib dem Spieletreff Tecklenburger Land oder melde dich vorab für den nächsten Spieleabend an."
 	/>
 </svelte:head>
 
@@ -84,11 +84,11 @@
 	<section class="bg-surface-container-low px-6 py-14 md:py-16 border-b border-outline-variant/30">
 		<div class="mx-auto max-w-3xl">
 			<h1 class="font-headline text-3xl font-extrabold leading-tight md:text-4xl text-on-surface">
-				Vorab anmelden
+				Anmeldung und Kontakt
 			</h1>
 			<p class="mt-3 text-base leading-relaxed text-on-surface-variant md:text-lg max-w-xl">
-				Kein Muss – aber wer sich kurz anmeldet, hilft uns besser zu planen. Du kannst dich für das
-				nächste Treffen anmelden oder einfach Interesse bekunden.
+				Hast du Fragen zum Spieletreff oder möchtest du dich vorab anmelden? Schreib uns über das
+				Formular. Eine Voranmeldung ist freiwillig und hilft uns bei der Planung.
 			</p>
 			{#if nextEvent}
 				<div
@@ -127,18 +127,11 @@
 						<Icon name="check_circle" class="text-5xl text-primary" />
 						<div>
 							<h2 class="font-headline text-2xl font-extrabold text-on-surface">
-								Anmeldung erhalten!
+								Nachricht erhalten!
 							</h2>
 							<p class="mt-3 leading-relaxed text-on-surface-variant">
-								Vielen Dank, <strong class="text-on-surface">{name}</strong>! Deine Anmeldung ist
+								Vielen Dank, <strong class="text-on-surface">{name}</strong>! Deine Nachricht ist
 								bei uns angekommen.
-								{#if nextEvent}
-									Wir freuen uns auf dich am <strong class="text-on-surface"
-										>{formatHeroDate(nextEvent.start)}</strong
-									>.
-								{:else}
-									Wir freuen uns auf dich beim nächsten Spieletreff.
-								{/if}
 							</p>
 						</div>
 						<div class="mt-2 flex flex-wrap justify-center gap-3">
@@ -159,19 +152,18 @@
 						</div>
 					</div>
 				{:else}
-					<h2 class="font-headline text-xl font-extrabold text-on-surface">Deine Anmeldung</h2>
+					<h2 class="font-headline text-xl font-extrabold text-on-surface">Kontaktformular</h2>
 					<p class="mt-1 text-sm text-on-surface-variant">
-						Alle mit <span aria-hidden="true">*</span> markierten Felder sind Pflichtfelder. Du meldest
-						dich für das nächste Treffen an – oder gibst einfach Bescheid, dass du grundsätzlich dabei
-						sein möchtest.
+						Alle mit <span aria-hidden="true">*</span> markierten Felder sind Pflichtfelder. Für eine
+						Voranmeldung reichen dein Name und deine E-Mail-Adresse.
 					</p>
 
 					<form onsubmit={handleSubmit} class="mt-6 flex flex-col gap-5" novalidate>
 						<!-- Name -->
 						<div class="flex flex-col gap-1.5">
-							<label for="name" class="font-label text-sm font-semibold text-on-surface-variant"
-								>Name <span aria-hidden="true">*</span></label
-							>
+							<label for="name" class="font-label text-sm font-semibold text-on-surface-variant">
+								Name <span aria-hidden="true">*</span>
+							</label>
 							<input
 								id="name"
 								type="text"
@@ -186,9 +178,9 @@
 
 						<!-- E-Mail -->
 						<div class="flex flex-col gap-1.5">
-							<label for="email" class="font-label text-sm font-semibold text-on-surface-variant"
-								>E-Mail-Adresse <span aria-hidden="true">*</span></label
-							>
+							<label for="email" class="font-label text-sm font-semibold text-on-surface-variant">
+								E-Mail-Adresse <span aria-hidden="true">*</span>
+							</label>
 							<input
 								id="email"
 								type="email"
@@ -206,13 +198,14 @@
 							<label
 								for="nachricht"
 								class="font-label text-sm font-semibold text-on-surface-variant"
-								>Nachricht <span class="font-normal opacity-70">(optional)</span></label
 							>
+								Nachricht <span class="font-normal opacity-70">(optional)</span>
+							</label>
 							<textarea
 								id="nachricht"
 								bind:value={nachricht}
 								disabled={isLoading}
-								placeholder="Hast du noch Fragen oder Anmerkungen?"
+								placeholder="Was möchtest du uns mitteilen?"
 								rows="4"
 								class="resize-y rounded-[var(--radius-lg)] border border-outline-variant bg-surface px-4 py-3 text-on-surface placeholder:text-on-surface-variant/50 transition-colors hover:border-outline focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/40 disabled:opacity-50 disabled:cursor-not-allowed"
 							></textarea>
@@ -244,20 +237,21 @@
 									Wird gesendet …
 								</span>
 							{:else}
-								Jetzt anmelden
+								Formular absenden
 							{/if}
 						</button>
 
 						<!-- DSGVO note -->
 						<p class="text-center text-xs leading-relaxed text-on-surface-variant/60">
-							Deine Angaben werden nur für die Bearbeitung deiner Anmeldung genutzt. Das Formular
-							wird über <strong class="text-on-surface-variant/80">Resend</strong> (USA) versendet –
-							mit dem ein Auftragsverarbeitungsvertrag besteht. Mehr dazu in unserer
+							Deine Angaben werden nur für die Bearbeitung deiner Anfrage oder Anmeldung genutzt.
+							Das Formular wird über <strong class="text-on-surface-variant/80">Resend</strong>
+							(USA) versendet – mit dem ein Auftragsverarbeitungsvertrag besteht. Mehr dazu in unserer
 							<a
 								href={resolve('datenschutz/')}
 								class="underline decoration-on-surface-variant/30 transition-colors hover:text-on-surface-variant"
-								>Datenschutzerklärung</a
-							>.
+							>
+								Datenschutzerklärung
+							</a>.
 						</p>
 					</form>
 				{/if}

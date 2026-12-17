@@ -37,9 +37,9 @@ $nachricht = htmlspecialchars($nachricht, ENT_QUOTES, 'UTF-8');
 
 $to            = 'kauto@gmx.de';
 $senderAddress = 'onboarding@resend.dev';
-$subject       = 'Anmeldung Spieletreff Tecklenburger Land – ' . $name;
+$subject       = 'Webformular Spieletreff Tecklenburger Land – ' . $name;
 
-$body  = "Neue Anmeldung über das Webformular:\n\n";
+$body  = "Neuer Eingang über das Kontaktformular:\n\n";
 $body .= "Name:    " . $name . "\n";
 $body .= "E-Mail:  " . $safeEmail . "\n";
 if (!empty($nachricht)) {

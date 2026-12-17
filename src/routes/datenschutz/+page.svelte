@@ -27,9 +27,9 @@
 					</p>
 					<p>
 						Telefon:
-						<a class="text-primary font-bold hover:underline" href="tel:+495452919568"
-							>05452 919568</a
-						><br />
+						<a class="text-primary font-bold hover:underline" href="tel:+495452919568">
+							05452 919568
+						</a><br />
 						E-Mail:
 						<a
 							class="text-primary font-bold hover:underline"
@@ -84,21 +84,22 @@
 
 				<section class="space-y-2">
 					<h2 class="text-xl font-bold font-headline text-on-surface">
-						5. Anmeldeformular und E-Mail-Versand
+						5. Kontaktformular und E-Mail-Versand
 					</h2>
 					<p>
-						Auf unserer Website kannst du dich vorab für einen Spieleabend anmelden. Dabei erheben
-						wir folgende Daten: Name, E-Mail-Adresse sowie eine optionale Nachricht.
+						Über das Formular kannst du uns eine Nachricht schreiben oder dich vorab für einen
+						Spieleabend anmelden. Dabei erheben wir deinen Namen, deine E-Mail-Adresse und deine
+						Nachricht, falls du eine eingibst.
 					</p>
 					<p>
-						Diese Daten verwenden wir ausschließlich, um deine Anmeldung zu bearbeiten.
-						Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (Durchführung vorvertraglicher
-						Maßnahmen).
+						Diese Daten verwenden wir ausschließlich, um deine Anfrage oder Anmeldung zu bearbeiten.
+						Für Anmeldungen ist die Rechtsgrundlage Art. 6 Abs. 1 lit. b DSGVO (Durchführung
+						vorvertraglicher Maßnahmen).
 					</p>
 					<p>
-						Für den E-Mail-Versand der Anmeldung setzen wir den Dienst <strong>Resend</strong> (Resend,
+						Für den E-Mail-Versand aus dem Formular setzen wir den Dienst <strong>Resend</strong> (Resend,
 						Inc., 2261 Market Street #5496, San Francisco, CA 94114, USA) ein. Resend verarbeitet dabei
-						deine E-Mail-Adresse sowie den Inhalt der Anmeldung als Auftragsverarbeiter gemäß Art. 28
+						deine E-Mail-Adresse sowie den Inhalt des Formulars als Auftragsverarbeiter gemäß Art. 28
 						DSGVO. Es besteht ein Auftragsverarbeitungsvertrag (Data Processing Addendum).
 					</p>
 					<p>
@@ -109,8 +110,10 @@
 							class="text-primary font-semibold hover:underline"
 							href="https://resend.com/legal/privacy-policy"
 							target="_blank"
-							rel="noopener noreferrer">Datenschutzerklärung von Resend</a
-						>.
+							rel="noopener noreferrer"
+						>
+							Datenschutzerklärung von Resend
+						</a>.
 					</p>
 					<p>
 						Deine Anmeldedaten werden nach dem jeweiligen Spieleabend gelöscht, spätestens jedoch
